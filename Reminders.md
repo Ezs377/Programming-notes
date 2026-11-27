@@ -1,18 +1,23 @@
-TODO:
-Make folder for software/ work/school stuff only, and move programs there
-
-
-Java JDK ver 23 is installed on my current laptop in C drive (Program Files) and has an environmental variable implemented (JAVA-HOME). Java (JRE) is included in JDK.
-
-Eclipse is installed in C drive
-
-GNU make is installed in C drive -> Program Files x86
-
 "Java stuff" folder in "School stuff" folder has some random useful mini-code for referencing
 
-Msys2 and ARM gnu are installed in C drive
+Java version 8 is installed in "C:\Program Files (x86)\Common Files\Oracle\Java\java8path\java.exe" (use `where java`)
+
+Java version 26 is installed in "C:\Program Files\Common Files\Oracle\Java\javapath\java.exe"
+
+Both Java versions have been added to environment variables.
+
+UPPAAL version has Java packed inside.
+
+Go is installed in Programs folder, use `go version` to check if it's installed.
+
+Choco installed.
+
+
+
 
 Python 3.13.3 is the "global" version where pip installs everything.
+
+Using Microsoft Powertoys, the F6 and F7 keys have been binded to previous/next track functions. The copilot key has also been binded to CTRL for now.
 
 
 ## Git stuff:
